@@ -17,7 +17,7 @@ Building scalable applications, backend systems and digital products.
 
 ## 👨‍💻 About Me
 
-I'm a Full-Stack Software Engineer with 2.5+ years
+I'm a Full-Stack Software Engineer with 3+ years
 of experience building and maintaining production
 web, backend and mobile applications.
 
